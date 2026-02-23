@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Global reset ──────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #02040f;
+  color: white;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide scrollbar on Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0,247,255,0.2) transparent;
+}
+
+/* Hide scrollbar on Webkit */
+::-webkit-scrollbar        { width: 4px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background: rgba(0,247,255,0.2); border-radius: 2px; }
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid #00f7ff;
+  outline-offset: 4px;
+}
